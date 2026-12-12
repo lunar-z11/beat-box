@@ -4,7 +4,7 @@ int main(void) {
     // Initialization
     float WINDOW_X = 1280;
     float WINDOW_Y = 720;
-    InitWindow(WINDOW_X, WINDOW_Y, "Hello World!");
+    InitWindow(WINDOW_X, WINDOW_Y, "Hole in the Wall");
     SetTargetFPS(GetMonitorRefreshRate(0));
     SetExitKey(KEY_E);
 
