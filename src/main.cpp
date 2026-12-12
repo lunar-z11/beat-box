@@ -4,7 +4,7 @@ int main(void) {
     // Initialization
     float WINDOW_X = 1280;
     float WINDOW_Y = 720;
-    InitWindow(WINDOW_X, WINDOW_Y, "Hole in the Wall");
+    InitWindow(WINDOW_X, WINDOW_Y, "Hole in the Wall v0.1");
     SetTargetFPS(GetMonitorRefreshRate(0));
     SetExitKey(KEY_E);
 
@@ -17,7 +17,6 @@ int main(void) {
     float ball_y = WINDOW_Y/2;
     float speed_x = 0;
     float speed_y = 0;
-    Color green = {20, 120, 120, 255};
 
     // Core loop
     while (!WindowShouldClose())
@@ -57,7 +56,7 @@ int main(void) {
         // Draw the screen
         BeginDrawing();
             DrawText(TextFormat("Press E to exit"), 5, 5, 20, WHITE);
-            ClearBackground(green);
+            ClearBackground(GREEN);
             DrawCircle(ball_x, ball_y, 20, WHITE);
         EndDrawing();
     }
