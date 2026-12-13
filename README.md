@@ -1,6 +1,9 @@
 # Hole in the Wall
 
-A simple C++ game built with [raylib](https://www.raylib.com/). Control a moving circle around a 1280×720 window, accelerate in four directions, and exit with `E`.
+A C++ game built in raylib. Control a moving circle around.
+The circle moves. yes. it does. MORE IS GOING TO BE ADDED AND THIS IS GONNA BE COOL
+
+probably?
 
 ## Features
 
@@ -9,6 +12,7 @@ A simple C++ game built with [raylib](https://www.raylib.com/). Control a moving
 - Frame-rate-independent movement speed
 - Full-screen refresh-rate target
 - Cross-platform build support
+- And a lot more things to add later, probably
 
 ## Controls
 
@@ -20,13 +24,17 @@ A simple C++ game built with [raylib](https://www.raylib.com/). Control a moving
 | `D` | Move right |
 | `E` | Exit |
 
-## Requirements
+## Running Requirements:
 
-- A C++20-compatible compiler (`g++` or `clang++`)
-- `make`
-- [raylib](https://www.raylib.com/)
+- idk just run the main.exe
 
-### Windows
+## Build Requirements
+
+- C++ compiler (C++20 or anything later)
+- make
+- raylib (https://www.raylib.com/)
+
+### Building on Windows
 
 The Makefile expects raylib under:
 
