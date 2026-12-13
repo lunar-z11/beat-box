@@ -15,8 +15,10 @@ class Player {
         float speed_y = 0;
         float position_x = 0;
         float position_y = 0;
-        int size = 20;
+        float size = 20;
         Color color = WHITE;
+        Rectangle hitbox = {position_x, position_y, size-2, size-2};
+        Rectangle object_hitbox = {position_x, position_y, size, size};
 };
 
 /*
