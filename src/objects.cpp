@@ -2,43 +2,53 @@
 
 // ALL OF THE GAME OBJECTS REST HERE!!!! PART ONE OF MY TERRIBLE CODE ORGANIZATION
 
-/*
-Believe it or not, this is the class for the player. Wow.
-
-Sincerely,
-Graeme
-*/
-
-class Player {
+// Struct for player instances
+struct Player {
     public:
         Vector2 speed = Vector2(0, 0);
         Vector2 position = Vector2(0, 0);
         float size = 20;
         float mass = 10;
         Color color = WHITE;
-        Rectangle hitbox = {position.x, position.y, size-2, size-2};
-        Rectangle object_hitbox = {position.x, position.y, size, size};
         bool gravity = false;
+
+        Rectangle hitbox_offset = {0, 0, size, size};
+        Rectangle GetHitbox() const {
+            return Rectangle {
+                position.x + hitbox_offset.x,
+                position.y + hitbox_offset.y,
+                hitbox_offset.width,
+                hitbox_offset.height
+            };
+        }
+
+        Rectangle obj_hitbox_offset = {0, 0, size, size};
+        Rectangle GetObjHitbox() const {
+            return Rectangle {
+                position.x + obj_hitbox_offset.x,
+                position.y + obj_hitbox_offset.y,
+                obj_hitbox_offset.width,
+                obj_hitbox_offset.height
+            };
+        }
 };
-
-/*
-Really?
-
-With love,
-Also Graeme
-*/
 
 // Layout for rectangle shapes
-
 class RectangleObject {
     public:
-        Vector2 position = Vector2(0, 0);
+        Vector2 position = Vector2(500, 500);
         Vector2 speed = Vector2(0, 0);
-        Vector2 size = Vector2(10, 10);
+        Vector2 size = Vector2(100, 100);
         bool gravity = false;
         Color color = WHITE;
-        Rectangle hitbox = {position.x, position.y, size.x, size.y};
-};
+        Rectangle hitbox_offset = {0, 0, size.x, size.y};
 
-// The copious amount of comments is definitely not in place to make the actual codebase bigger than the fucking Makefile...
-// Obviously not.
+        Rectangle GetHitbox() const {
+            return Rectangle {
+                position.x + hitbox_offset.x,
+                position.y + hitbox_offset.y,
+                hitbox_offset.width,
+                hitbox_offset.height
+            };
+        }
+};
