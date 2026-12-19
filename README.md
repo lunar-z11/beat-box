@@ -1,4 +1,4 @@
-# Hole in the Wall
+# Beat Box
 
 A C++ game built in raylib. Control a moving circle around.
 The circle moves. yes. it does. MORE IS GOING TO BE ADDED AND THIS IS GONNA BE COOL
