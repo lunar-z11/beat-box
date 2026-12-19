@@ -21,7 +21,7 @@ else
 endif
 
 CXX      := g++
-CXXFLAGS := -std=c++20 -Wall -Wextra -I.
+CXXFLAGS := --std=c++20 -fsyntax-only -Wconversion -Wdouble-promotion src/main.cpp
 LDFLAGS  :=
 LDLIBS   :=
 

@@ -2,8 +2,9 @@
 
 // ALL OF THE GAME OBJECTS REST HERE!!!! PART ONE OF MY TERRIBLE CODE ORGANIZATION
 
-// Struct for player instances
-struct Player {
+namespace {
+    // Struct for player instances
+    struct Player {
     public:
         Vector2 speed = Vector2(0, 0);
         Vector2 position = Vector2(0, 0);
@@ -13,7 +14,7 @@ struct Player {
         bool gravity = false;
 
         Rectangle hitbox_offset = {0, 0, size, size};
-        Rectangle GetHitbox() const {
+        [[nodiscard]] Rectangle GetHitbox() const {
             return Rectangle {
                 position.x + hitbox_offset.x,
                 position.y + hitbox_offset.y,
@@ -23,7 +24,7 @@ struct Player {
         }
 
         Rectangle obj_hitbox_offset = {0, 0, size, size};
-        Rectangle GetObjHitbox() const {
+        [[nodiscard]] Rectangle GetObjHitbox() const {
             return Rectangle {
                 position.x + obj_hitbox_offset.x,
                 position.y + obj_hitbox_offset.y,
@@ -31,10 +32,10 @@ struct Player {
                 obj_hitbox_offset.height
             };
         }
-};
+    };
 
-// Layout for rectangle shapes
-class RectangleObject {
+    // Layout for rectangle shapes
+    class RectangleObject {
     public:
         Vector2 position = Vector2(500, 500);
         Vector2 speed = Vector2(0, 0);
@@ -43,7 +44,7 @@ class RectangleObject {
         Color color = WHITE;
         Rectangle hitbox_offset = {0, 0, size.x, size.y};
 
-        Rectangle GetHitbox() const {
+        [[nodiscard]] Rectangle GetHitbox() const {
             return Rectangle {
                 position.x + hitbox_offset.x,
                 position.y + hitbox_offset.y,
@@ -51,4 +52,5 @@ class RectangleObject {
                 hitbox_offset.height
             };
         }
-};
+    };
+}
